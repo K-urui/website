@@ -1,0 +1,431 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brian Kipkurui - Men's SCI Representative Campaign</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Brian Kipkurui</div>
+            <div class="tagline-nav">Men's SCI Representative</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#manifesto" class="nav-link">Manifesto</a></li>
+                <li><a href="#events" class="nav-link">Events</a></li>
+                <li><a href="#vote" class="nav-link">Cast Your Vote</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+        <div class="hero-content">
+            <h1>BRIAN KIPKURUI</h1>
+            <p class="position">For Men's SCI Representative</p>
+            <p class="tagline">Leadership • Advocacy • Student Excellence</p>
+            <a href="#vote" class="cta-button">Cast Your Vote Now</a>
+        </div>
+    </header>
+
+    <!-- Manifesto Section -->
+    <section id="manifesto" class="manifesto">
+        <div class="container">
+            <h2>My Manifesto</h2>
+            <div class="manifesto-grid">
+                <div class="manifesto-card blue">
+                    <h3>🎯 Vision</h3>
+                    <p>To champion the interests of Science scholars through effective representation, ensuring our voices are heard in institutional decision-making and advocating for academic excellence.</p>
+                </div>
+                <div class="manifesto-card red">
+                    <h3>💪 Core Promises</h3>
+                    <ul>
+                        <li>Better support for laboratory resources</li>
+                        <li>Fair exam scheduling for science courses</li>
+                        <li>Industry internship opportunities</li>
+                        <li>Mentorship programs</li>
+                        <li>Advocacy for student welfare</li>
+                    </ul>
+                </div>
+                <div class="manifesto-card blue">
+                    <h3>🚀 Key Initiatives</h3>
+                    <ul>
+                        <li>Monthly science scholars forum</li>
+                        <li>Career development workshops</li>
+                        <li>Research grant information dissemination</li>
+                        <li>Enhanced library support hours</li>
+                        <li>Collaborative learning spaces</li>
+                    </ul>
+                </div>
+                <div class="manifesto-card red">
+                    <h3>🤝 Commitment</h3>
+                    <p>As your Men's SCI Representative, I commit to being accessible, responsive, and dedicated to advancing the interests of all science scholars. Your voice matters, and I will fight for your rights.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Section -->
+    <section id="events" class="events">
+        <div class="container">
+            <h2>Campaign Events</h2>
+            <div class="events-grid">
+                <div class="event-card">
+                    <div class="event-date">March 15, 2026</div>
+                    <h3>Campaign Launch Rally</h3>
+                    <p>Join us for the official kickoff of the Men's SCI Representative campaign. Meet Brian and learn about his vision!</p>
+                    <span class="event-location">📍 Science Block Courtyard</span>
+                    <span class="event-time">⏰ 10:00 AM - 12:00 PM</span>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">March 18, 2026</div>
+                    <h3>Students Engagement Forum</h3>
+                    <p>Open discussion where science scholars can share their challenges and expectations from their representative.</p>
+                    <span class="event-location">📍 Chemistry Lab Building</span>
+                    <span class="event-time">⏰ 2:00 PM - 4:00 PM</span>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">March 22, 2026</div>
+                    <h3>One-on-One Consultations</h3>
+                    <p>Meet Brian individually to discuss your concerns and ideas for the Men's SCI department.</p>
+                    <span class="event-location">📍 Various Campus Locations</span>
+                    <span class="event-time">⏰ By Appointment</span>
+                </div>
+                <div class="event-card">
+                    <div class="event-date">March 28, 2026</div>
+                    <h3>Final Campaign Rally</h3>
+                    <p>The last chance to show your support! Join the celebration and cast your vote for Brian Kipkurui.</p>
+                    <span class="event-location">📍 Main Campus Grounds</span>
+                    <span class="event-time">⏰ 4:00 PM - 6:00 PM</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vote Section -->
+    <section id="vote" class="vote-section">
+        <div class="container">
+            <h2>Cast Your Vote</h2>
+            <p class="vote-intro">Show your support for Brian Kipkurui as Men's SCI Representative. Fill in your details below to cast your vote.</p>
+            
+            <div class="form-wrapper">
+                <form id="voteForm" class="vote-form">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required placeholder="Enter your full name">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="contact">Contact Number *</label>
+                            <input type="tel" id="contact" name="contact" required placeholder="e.g., +254712345678">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="course">Course/Field *</label>
+                            <input type="text" id="course" name="course" required placeholder="e.g., Bachelor of Science in Computer Science">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contreg">Registration/ID Number (Private) *</label>
+                        <input type="text" id="contreg" name="contreg" required placeholder="e.g., SCI/2024/001234">
+                        <small style="color: #666;">This is stored privately on your device only - not shared to Google Sheets</small>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="comment">Why Do You Support Brian? *</label>
+                        <textarea id="comment" name="comment" rows="5" required placeholder="Share your reason for supporting Brian as your Men's SCI Representative..."></textarea>
+                    </div>
+
+                    <button type="submit" class="submit-btn">Cast Your Vote</button>
+                    
+                    <div id="successMessage" class="success-message" style="display: none;">
+                        <div class="message-content">
+                            <span class="check-icon">✓</span>
+                            <div>
+                                <strong>Vote Recorded Successfully!</strong>
+                                <p>Thank you for supporting Brian Kipkurui. Your vote has been recorded in our system.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div id="errorMessage" class="error-message" style="display: none;">
+                        <div class="message-content">
+                            <span class="error-icon">✗</span>
+                            <div id="errorText"></div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p><strong>Vote Brian Kipkurui</strong> - Men's SCI Representative 2026</p>
+            <p>Leadership. Advocacy. Excellence.</p>
+            <p style="margin-top: 1rem; font-size: 0.9rem;">© 2026 Brian Kipkurui Campaign. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+    // ============================================================================
+    // BRIAN KIPKURUI - MEN'S SCI REPRESENTATIVE CAMPAIGN
+    // Voting Form - JavaScript Handler
+    // ============================================================================
+
+    // ============================================================================
+    // CONFIGURATION - REPLACE WITH YOUR ACTUAL GOOGLE APPS SCRIPT URL
+    // ============================================================================
+    // 
+    // HOW TO GET YOUR URL:
+    // 1. Go to Google Apps Script editor
+    // 2. Click "Deploy" → "New deployment"
+    // 3. Choose "Web app"
+    // 4. Execute as: Your email
+    // 5. Who has access: Anyone
+    // 6. Click "Deploy"
+    // 7. Copy the deployment URL
+    // 8. Replace 'YOUR_DEPLOYMENT_URL_HERE' with the URL you copied
+    //
+    // EXAMPLE: https://script.google.com/macros/s/AKfycbxABC123XYZ123ABC/usercallback
+    //
+    const GOOGLE_APPS_SCRIPT_URL='https://script.google.com/macros/s/AKfycbxk_HmwLQRw_Wm-Kl2IqaSRWG60IBGDHDeltaJmWAMdzx2AFBEeoZ-C10V0luM_FN-v/exec';
+
+
+    // ============================================================================
+    // FORM SUBMISSION HANDLER
+    // ============================================================================
+
+    document.getElementById('voteForm').addEventListener('submit', async (e) => {
+        e.preventDefault();
+        console.log('Form submission started...');
+
+        // Get form values
+        const name = document.getElementById('name').value.trim();
+        const contact = document.getElementById('contact').value.trim();
+        const course = document.getElementById('course').value.trim();
+        const contreg = document.getElementById('contreg').value.trim();
+        const comment = document.getElementById('comment').value.trim();
+
+        console.log('Form values:', { name, contact, course, contreg, comment });
+
+        // Clear previous messages
+        document.getElementById('successMessage').style.display = 'none';
+        document.getElementById('errorMessage').style.display = 'none';
+
+        // VALIDATION 1: Check all fields are filled
+        if (!name || !contact || !course || !contreg || !comment) {
+            console.error('Validation failed: Missing required fields');
+            showError('❌ Please fill in all fields');
+            return;
+        }
+
+        // VALIDATION 2: Check if configuration URL is set
+        if (GOOGLE_APPS_SCRIPT_URL === 'YOUR_DEPLOYMENT_URL_HERE' || !GOOGLE_APPS_SCRIPT_URL.includes('script.google.com')) {
+            console.error('Configuration error: URL not set');
+            showError('❌ Website not configured. Ask Brian to update the deployment URL.');
+            return;
+        }
+
+        // VALIDATION 3: Validate phone number format
+        const phoneRegex = /^[\+]?[(]?[0-9]{3}[)]?[-\s\.]?[0-9]{3}[-\s\.]?[0-9]{4,6}$/;
+        if (!phoneRegex.test(contact.replace(/\s+/g, ''))) {
+            console.error('Validation failed: Invalid phone number');
+            showError('❌ Please enter a valid phone number (e.g., +254712345678)');
+            return;
+        }
+
+        // Disable submit button and show loading state
+        const submitBtn = document.querySelector('.submit-btn');
+        const originalText = submitBtn.textContent;
+        submitBtn.disabled = true;
+        submitBtn.textContent = '⏳ Submitting your vote...';
+
+        try {
+            console.log('Sending data to:', GOOGLE_APPS_SCRIPT_URL);
+
+            // Prepare vote data (registration number NOT sent to Google Sheets)
+            const voteData = {
+                name: name,
+                contact: contact,
+                course: course,
+                comment: comment
+                // Registration number intentionally excluded for privacy
+            };
+
+            console.log('Vote data to send:', voteData);
+
+            // Send to Google Apps Script
+            const response = await fetch(GOOGLE_APPS_SCRIPT_URL, {
+                method: 'POST',
+                mode: 'no-cors',  // Important: This allows CORS requests
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify(voteData)
+            });
+
+            console.log('Server response received');
+
+            // Save registration number locally (privacy first)
+            saveVoteLocally(name, contreg, contact);
+            console.log('Vote saved locally');
+
+            // Show success message
+            showSuccess();
+            console.log('Success message displayed');
+
+            // Reset form
+            document.getElementById('voteForm').reset();
+            console.log('Form reset');
+
+        } catch (error) {
+            console.error('Error occurred:', error.message);
+            console.error('Full error:', error);
+            
+            // Even if network error, save locally
+            saveVoteLocally(name, contreg, contact);
+            
+            showError(`⚠️ Network issue, but your vote was saved locally. Error: ${error.message}`);
+        } finally {
+            // Re-enable submit button
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalText;
+        }
+    });
+
+
+    // ============================================================================
+    // UTILITY FUNCTIONS
+    // ============================================================================
+
+    /**
+     * Display success message to user
+     */
+    function showSuccess() {
+        const successMsg = document.getElementById('successMessage');
+        successMsg.style.display = 'block';
+        
+        // Scroll to message
+        successMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        // Auto-hide after 5 seconds
+        setTimeout(() => {
+            successMsg.style.display = 'none';
+        }, 5000);
+    }
+
+    /**
+     * Display error message to user
+     * @param {string} message - Error message to display
+     */
+    function showError(message) {
+        const errorMsg = document.getElementById('errorMessage');
+        const errorText = document.getElementById('errorText');
+        errorText.textContent = message;
+        errorMsg.style.display = 'block';
+        
+        // Scroll to message
+        errorMsg.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+
+        console.log('Error displayed:', message);
+    }
+
+    /**
+     * Save vote locally in browser localStorage for privacy
+     * Registration number NEVER sent to server
+     * @param {string} name - Voter name
+     * @param {string} regNumber - Registration number
+     * @param {string} contact - Contact number
+     */
+    function saveVoteLocally(name, regNumber, contact) {
+        try {
+            // Get existing votes from local storage
+            const existingVotes = localStorage.getItem('briankipkuruiVotes') || '[]';
+            const votes = JSON.parse(existingVotes);
+
+            // Create new vote record
+            const newVote = {
+                name: name,
+                registrationNumber: regNumber,
+                contact: contact,
+                timestamp: new Date().toLocaleString('en-US', { 
+                    timeZone: 'Africa/Nairobi',
+                    year: 'numeric',
+                    month: '2-digit',
+                    day: '2-digit',
+                    hour: '2-digit',
+                    minute: '2-digit',
+                    second: '2-digit'
+                })
+            };
+
+            // Add to votes array
+            votes.push(newVote);
+
+            // Save back to local storage
+            localStorage.setItem('briankipkuruiVotes', JSON.stringify(votes));
+            
+            console.log(`✓ Vote saved locally. Total votes stored: ${votes.length}`);
+        } catch (error) {
+            console.error('Error saving vote locally:', error);
+        }
+    }
+
+    /**
+     * Get all votes stored locally (for debugging)
+     * Returns votes from browser storage only
+     */
+    function getLocalVotes() {
+        try {
+            const votes = JSON.parse(localStorage.getItem('briankipkuruiVotes') || '[]');
+            console.log(`Local votes: ${votes.length}`, votes);
+            return votes;
+        } catch (error) {
+            console.error('Error retrieving local votes:', error);
+            return [];
+        }
+    }
+
+    /**
+     * Clear all local votes (for testing)
+     */
+    function clearLocalVotes() {
+        localStorage.removeItem('briankipkuruiVotes');
+        console.log('✓ All local votes cleared');
+    }
+
+    /**
+     * Smooth navigation between sections
+     */
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            const href = this.getAttribute('href');
+            const target = document.querySelector(href);
+            if (target) {
+                target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    // ============================================================================
+    // DEBUG UTILITIES (Open browser console to use)
+    // ============================================================================
+    // Type these in your browser console (F12) to debug:
+    // - getLocalVotes()         : See all locally stored votes
+    // - clearLocalVotes()       : Clear all local votes
+    // - console.log(GOOGLE_APPS_SCRIPT_URL)  : Check the deployment URL
+
+    console.log('✓ Brian Kipkurui Voting Form Loaded');
+    console.log('Configuration URL:', GOOGLE_APPS_SCRIPT_URL);
+    console.log('For debugging, run: getLocalVotes() or clearLocalVotes() in console');
+    </script>
+</body>
+</html>
